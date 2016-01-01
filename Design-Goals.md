@@ -9,7 +9,7 @@ Here is a list of design goals for building **Trackable Entities Express**:
 - [Client-side model metadata](#6-client-side-model-metadata-issue-6)
 - [Convention-based metadata](#7-convention-based-metadata-issue-7)
 - [Snapshot-based change tracking](#8-snapshot-based-change-tracking-issue-8)
-- [Observer-based change tracking](#9-Observer-based-change-tracking-issue-9)
+- [Observer-based change tracking](#9-observer-based-change-tracking-issue-9)
 - [Support for immutable types](#10-support-for-immutable-types-issue-10)
 
 #### 1. More focus on **libraries** than on **tools** [[Issue #1](https://github.com/TrackableEntities/TrackableEntities.Express.Home/issues/1)]
