@@ -1,7 +1,7 @@
 # Trackable Entities Express Design Goals
 
 Here is a list of design goals for building **Trackable Entities Express**:
-- [More focus on libraries than on tools](#more-focus-on-libraries-than-on-tools-issue-1)
+- [More focus on libraries than on tools](#1-more-focus-on-libraries-than-on-tools-issue-1)
 
 #### 1. More focus on **libraries** than on **tools** [[Issue #1](https://github.com/TrackableEntities/TrackableEntities.Express.Home/issues/1)]
 
