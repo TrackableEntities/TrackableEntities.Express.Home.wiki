@@ -1,8 +1,9 @@
 # Trackable Entities Express Design Goals
 
 Here is a list of design goals for building **Trackable Entities Express**:
+- [More focus on libraries than on tools](#more-focus-on-libraries-than-on-tools-issue-1)
 
-1. More focus on **libraries** than on **tools** [[Issue #1](https://github.com/TrackableEntities/TrackableEntities.Express.Home/issues/1)]
+#### 1. More focus on **libraries** than on **tools** [[Issue #1](https://github.com/TrackableEntities/TrackableEntities.Express.Home/issues/1)]
 
   - We should allow developers to use a set of libraries to quickly get up and running without relying as much on using special tools, such as T4 templates or Visual Studio extensions.
   - This will allow developers to use any kind of code editor or IDE on any platform, rather than requiring Visual Studio and Windows.
