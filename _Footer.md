@@ -1,2 +1,2 @@
-### Want to contribute to this Wiki?
-[Fork](https://help.github.com/articles/fork-a-repo/) the [Home](../../TrackableEntities.Express.Home) repository and send a [pull request](https://help.github.com/articles/using-pull-requests/).
+#### Do you have suggestions for this wiki?
+Create a new [Issue](../../TrackableEntities.Express.Home/issues) in the [Home](../../TrackableEntities.Express.Home) repository where you can post your feedback.
