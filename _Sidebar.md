@@ -1,7 +1,7 @@
 #### Trackable Entities Express Wiki
 
-[Home]([Home])
+[Home]()
 
-[Design Goals]([Design-Goals])
+[Design Goals](design-goals)
 
-[Coding Guidelines]([Coding-Guidelines])
+[Coding Guidelines](coding-guidelines)
